@@ -1,9 +1,9 @@
-# homelab
+# Homelab
 Documenting my ongoing journey into homelabbing, self-hosting, networking, and local AI.
 
 # Homelab Journey & Architecture Log
 
-A work-in-progress repository documenting my ongoing journey into **homelabbing, self-hosting, networking, and local AI**. Everything here is retrospective and reflects what has been built, tested, and learned so far.
+A work-in-progress repository documenting my ongoing journey into **homelabbing, self-hosting, networking, and local AI**. Everything here is retrospective and reflects what has been built, tested, and learned so far. I store a separate log of the detailed architecture should I wish to rebuild or upgrade.
 
 > **Security & Privacy Note:** This is a sanitised public reference. All internal IP addresses use RFC1918 placeholders (`192.168.x.x`), container hostnames are generalised, and private internal DNS domain names have been redacted to prevent reconnaissance.
 
@@ -13,7 +13,6 @@ A work-in-progress repository documenting my ongoing journey into **homelabbing,
 
 * **[Service Inventory & Allocations](docs/inventory.md)**: Generalised LXC/VM resource tiers, VMID layout, and stack overview.
 * **[Deployment Milestones & Log](docs/milestones.md)**: Chronological record of what has been built so far, key lessons learned, and what's next.
-* **[Telemetry Agent Template](scripts/install-beszel-agent.sh)**: Sanitised helper script template for onboarding containers to monitoring.
 
 ---
 
@@ -44,3 +43,8 @@ All virtual guests follow a structured 3-digit VMID block scheme and `<env>-<rol
 * Refining Grafana dashboards and container telemetry.
 * Tuning local LLM context windows and wiring self-hosted meta-search into local AI agents.
 * Planning future expansion to a secondary low-power node for 24/7 core infrastructure, hardware transcoding, and Proxmox Backup Server (PBS).
+
+---
+
+## Acknowledgements
+I have learned and implemented all shared in this repo via a combination of Gemini (using Notebooks and skills), homelabbing YouTube tutorials, Proxmox VE Documentation, guidance available on the Proxmox VE community scripts, and curious exploration.
